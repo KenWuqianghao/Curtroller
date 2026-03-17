@@ -1,0 +1,41 @@
+{
+  "name": "curtroller",
+  "displayName": "Curtroller — Controller for Cursor",
+  "description": "Control Cursor with a PlayStation controller. Full vibe coding.",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "curtroller.start",
+        "title": "Curtroller: Start"
+      },
+      {
+        "command": "curtroller.showHud",
+        "title": "Curtroller: Show HUD"
+      },
+      {
+        "command": "curtroller.dumpCommands",
+        "title": "Curtroller: Dump Available Commands"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
